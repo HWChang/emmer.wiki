@@ -9,6 +9,15 @@ We named this algorithm EMMER, which stands for Entropy-based Method for Microbi
 ## Quick demonstration
 [TODO]
 
+
+## Tutorial
+[TODO]
+
+
+## How EMMER algorithm works?
+[TODO]
+
+
 ## About
 - **Version:** 1.0
 - **License:** BSD 3-Clause License
