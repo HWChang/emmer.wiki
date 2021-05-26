@@ -3,7 +3,7 @@ EMMER, which stands for Entropy-based Method for Microbial Ecology Research, is 
 
 ![Figure 1. What EMMER can do?](https://drive.google.com/uc?id=1m2O658NZMInmYYlyI9AdUuz2hbg14U6X)
 
-We named this algorithm EMMER because we originally developed this algorithm to processing data from microbiota and microbiome studies. Later we realize this algorithm has wider application because the EMMER algorithm and PCA share the same mathematical procedure.
+We named this algorithm EMMER because we originally developed this algorithm to processing data from microbiota and microbiome studies. Later we realize this algorithm has a wider application because the EMMER algorithm and PCA share the same mathematical procedure.
 
 
 ## Quick demonstration
