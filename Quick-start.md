@@ -7,8 +7,9 @@ EMMER expect to work on csv file(s). Each row is a sample and each column is a m
 - **Current limitations:** Currently EMMER does not support matrix with categorial data. In addition, please don't use "__" (double underscore) in row names.
 
 ## Quick start
-Fig. 2 illustrates what we are trying to do in this part of the tutorial. 
+Fig. 2 ([view figure](https://drive.google.com/file/d/1J0Xff0fIX3jA7rck9pjy-wHSPJaSJCCg/view?usp=sharing)) illustrates what we are trying to do in this part of the tutorial. 
 
-
+![Figure 2. What EMMER can do?](https://drive.google.com/uc?id=1J0Xff0fIX3jA7rck9pjy-wHSPJaSJCCg)
+**Fig. 2 EMMER will select a set of information-rich features**
 
 
