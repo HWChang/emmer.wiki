@@ -21,7 +21,9 @@ cd where_you_want_to_store_the_script
 ```
 
 Then enter the command: 
-```python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0.001 -z 0.33 -r -p -q -s```
+```
+python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0.001 -z 0.33 -r -p -q -s
+```
 
 You will see a six-panel figure (Fig. 3; [view figure](https://drive.google.com/file/d/1IrfTrFPJW_bFQJZ4FnmCZD91TlwJCX0T/view?usp=sharing))
 
