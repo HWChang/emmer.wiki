@@ -60,13 +60,13 @@ After decide whether you want to transform and filter input data, you need to se
 
 You will notice ```-p``` and ```-s``` in our example. ```-p``` tells EMMER to plot PCA plot(s). When using ```-p``` argument, EMMER will generate an interactive window that allows you to rotate 3D PCA plot(s). Once you are satisfy with the result, simply close the window and you will see a PDF file appear under ```where_you_want_to_store_the_script```. 
 
-**Current limitation:** EMMER cannot generate PCA plot if you only input one csv file (```-i```). 
+- **Current limitation:** EMMER cannot generate PCA plot if you only input one csv file (```-i```). 
 
 - How can I change the coloring or aesthetic settings **(TODO: add this page)** 
 
 We designed ```emmer.harvest``` module for feature selection and quick sanity checks. Add ```-s``` and ```-p``` together in the command will tell EMMER to generate plots for sanity checks. For example, how do you know the filter setting make sense? You can see if you set a reasonable filter by comparing **Fig. 3A** and **Fig. 3C**. To see if your thresholds for feature selection is OK, you can compare **Fig. 3A** to **Fig. 3E**. If **Fig. 3A** and **Fig. 3E** looks similar, the thresholds you use is fine.
 
-**Known bug:** EMMER will generate error when the feature selection results in only one or two information-rich features and you still want to use ```-s``` for sanity checks.
+- **Known bug:** EMMER will generate error when the feature selection results in only one or two information-rich features and you still want to use ```-s``` for sanity checks.
 
 In addition to our PCA plot, EMMER will generate two folders under ```where_you_want_to_store_the_script```. You can find a log in ```emmer_notebook```. You will see a lot of files in ```output``` folder. Inside the ```output``` folder, you should see a csv file called ```information_rich_features_summary.csv```. The matrix in ```information_rich_features_summary.csv``` looks like this:
 
