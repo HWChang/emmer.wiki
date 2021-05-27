@@ -83,6 +83,7 @@ ASV_7	0	        1
 In this matrix, row names are the name of information-rich feature. Each column corresponding to a input csv file (based on ```-i``` setting). "1" and "0" means whether a given feature is a information-rich feature in a given input csv file. For example you can see (1,1) in this matrix is "1", that means "ASV_1" is considered as an information-rich feature in "group_A.csv". You can also see (1,2) is a "0", that means "ASV_1" is not considered as an information-rich feature in "group_B.csv".
 
 - How reliable is this information-rich feature calling method? **(TODO: add this page)** 
+- Learn more about other EMMER output files **(TODO: add this page)**
 
 With the basic understanding of EMMER, let's learn more about **arguments used for feature selection** in our next section.
  
