@@ -1,6 +1,5 @@
 
-
-## Usage
+## Tutorial
 Go to the directory where you store ```emmer```
 
 ```bash
