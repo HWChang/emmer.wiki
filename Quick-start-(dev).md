@@ -38,6 +38,11 @@ Now, let turn our attention to understanding the arguments in our example comman
 ```
 python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0.001 -z 0.33 -r -p -q -s
 ```
+
+```-i``` is the input directory that contains one or many csv files or a path to specific csv file.
+
+- Tell me more about one versus multiple csv files **(TODO: add this page)**
+
 As illustrate in **Fig. 2**, we can transform and/or filter the input matrix before running EMMER. The objective of data filtering is to speed up EMMER feature selection step. You might need some prior knowledge when deciding whether your want to transform or filter the data. 
 
 In our command, ```-r``` tells EMMER that you want to transform the input matrix. When adding this argument, EMMER will row normalized your input data before the filter and feature selection steps. In microbiota dataset, using ```-r``` allow user to convert a "count" matrix into a "relative abundance" matrix.
@@ -50,12 +55,27 @@ It is important to know that when you will ```-r```, ```-d```, and ```-z``` in y
 
 After decide whether you want to transform and filter input data, you need to set the thresholds for choosing information-rich feature. In this example, ```-t```, ```-l```, and ```-q``` are the three arguments that determine the thresholds in the example above. We will elucidate the details of threshold setting in the following sections.
 
-- Arguments used for feature selection
-- Parameter optimization
+- Arguments used for feature selection **(TODO: add this page)**
+- Parameter optimization **(TODO: add this page)**
 
-You will notice ```-p``` and ```-s``` in our example. ```-p``` tells EMMER to plot PCA plot(s). 
+You will notice ```-p``` and ```-s``` in our example. ```-p``` tells EMMER to plot PCA plot(s). When using ```-p``` argument, EMMER will generate an interactive window that allows you to rotate 3D PCA plot(s). Once you are satisfy with the result, simply close the window and you will see a PDF file appear under ```where_you_want_to_store_the_script```
 
-We design ```emmer.harvest``` module for feature selection and quick sanity checks. Add ```-s``` and ```-p``` together in the command will tell EMMER to generate plots for sanity checks. For example, how do you know the filter setting make sense? You can see if you set a reasonable filter by comparing **Fig. 3A** and **Fig. 3C**. To see if your thresholds for feature selection is OK, you can compare **Fig. 3A** to **Fig. 3E**. If **Fig. 3A** and **Fig. 3E** looks similar, the thresholds you use is fine.
+- How can I change the coloring or aesthetic settings **(TODO: add this page)** 
+
+We designed ```emmer.harvest``` module for feature selection and quick sanity checks. Add ```-s``` and ```-p``` together in the command will tell EMMER to generate plots for sanity checks. For example, how do you know the filter setting make sense? You can see if you set a reasonable filter by comparing **Fig. 3A** and **Fig. 3C**. To see if your thresholds for feature selection is OK, you can compare **Fig. 3A** to **Fig. 3E**. If **Fig. 3A** and **Fig. 3E** looks similar, the thresholds you use is fine.
+
+In addition to our PCA plot, EMMER will generate two folders under ```where_you_want_to_store_the_script```. You can find a log in ```emmer_notebook```. You will see a lot of files in ```output``` folder. Inside the ```output``` folder, you should see a csv file called ```information_rich_features_summary.csv```. 
+
+```
+	group_A.csv	group_B.csv
+ASV_1	1	0
+ASV_15	0	1
+ASV_2	1	1
+ASV_3	1	0
+ASV_32	0	1
+ASV_4	0	1
+ASV_7	0	1
+```
 
 With the basic understanding of EMMER, let's learn more about **arguments used for feature selection** in our next section.
  
