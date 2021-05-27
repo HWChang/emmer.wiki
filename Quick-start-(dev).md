@@ -41,5 +41,10 @@ python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0
 As illustrate in **Fig. 2**, we can transform and/or filter the input matrix before running EMMER. The objective of data filtering is to speed up EMMER feature selection step. You might need some prior knowledge when deciding whether your want to transform or filter the data. 
 
 
-In our command, ```-r``` tells EMMER that you want to filter the data. When adding this argument, EMMER will row normalized your input data before the filter and feature selection steps. In microbiota dataset, using ```-r``` allow user to convert a "count" matrix into a "relative abundance" matrix.
+In our command, ```-r``` tells EMMER that you want to transform the input matrix. When adding this argument, EMMER will row normalized your input data before the filter and feature selection steps. In microbiota dataset, using ```-r``` allow user to convert a "count" matrix into a "relative abundance" matrix.
 
+Set ```-f``` as ```'HardFilter'``` tells EMMER that you want filter the data. There are two additional arguments, ```-d``` and ```-z```, that tells EMMER how to filter your data. ```-d``` determines the detection limit. In our example, we set ```-d``` at 0.001, which is equivalent of 0.1% in relative abundance (we ask EMMER to calculate relative abundance by setting ```-r```). ```-z``` should be a number less than 1 but greater than 0. This number represents the maximum fraction of element in each column of you matrix that can be zero. Any column (measurements) contains more 0 than ```-z``` will be remove before running EMMER.
+
+It is important to know that when you will ```-r```, ```-d```, and ```-z``` in your command. Their order of execution are: ```-r```, ```-d```, and ```-z```.
+
+ 
