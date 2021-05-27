@@ -40,11 +40,22 @@ python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0
 ```
 As illustrate in **Fig. 2**, we can transform and/or filter the input matrix before running EMMER. The objective of data filtering is to speed up EMMER feature selection step. You might need some prior knowledge when deciding whether your want to transform or filter the data. 
 
-
 In our command, ```-r``` tells EMMER that you want to transform the input matrix. When adding this argument, EMMER will row normalized your input data before the filter and feature selection steps. In microbiota dataset, using ```-r``` allow user to convert a "count" matrix into a "relative abundance" matrix.
 
-Set ```-f``` as ```'HardFilter'``` tells EMMER that you want filter the data. There are two additional arguments, ```-d``` and ```-z```, that tells EMMER how to filter your data. ```-d``` determines the detection limit. In our example, we set ```-d``` at 0.001, which is equivalent of 0.1% in relative abundance (we ask EMMER to calculate relative abundance by setting ```-r```). ```-z``` should be a number less than 1 but greater than 0. This number represents the maximum fraction of element in each column of you matrix that can be zero. Any column (measurements) contains more 0 than ```-z``` will be remove before running EMMER.
+Set ```-f``` as ```'HardFilter'``` tells EMMER that you want filter the data. There are two additional arguments, ```-d``` and ```-z```, that tells EMMER how to filter your data. ```-d``` determines the detection limit. In our example, we set ```-d``` at 0.001, which is equivalent of 0.1% in relative abundance (we ask EMMER to calculate relative abundance by setting ```-r```, remember?). Any number that is less than ```-d``` will be set as 0.
+
+```-z``` should be a number less than 1 but greater than 0. This number represents the maximum fraction of element in each column of you matrix that can be zero. Any column contains more 0 than ```-z``` will be remove before running EMMER feature selection step.
 
 It is important to know that when you will ```-r```, ```-d```, and ```-z``` in your command. Their order of execution are: ```-r```, ```-d```, and ```-z```.
 
+After decide whether you want to transform and filter input data, you need to set the thresholds for choosing information-rich feature. In this example, ```-t```, ```-l```, and ```-q``` are the three arguments that determine the thresholds in the example above. We will elucidate the details of threshold setting in the following sections.
+
+- Arguments used for feature selection
+- Parameter optimization
+
+You will notice ```-p``` and ```-s``` in our example. ```-p``` tells EMMER to plot PCA plot(s). 
+
+We design ```emmer.harvest``` module for feature selection and quick sanity checks. Add ```-s``` and ```-p``` together in the command will tell EMMER to generate plots for sanity checks. For example, how do you know the filter setting make sense? You can see if you set a reasonable filter by comparing **Fig. 3A** and **Fig. 3C**. To see if your thresholds for feature selection is OK, you can compare **Fig. 3A** to **Fig. 3E**. If **Fig. 3A** and **Fig. 3E** looks similar, the thresholds you use is fine.
+
+With the basic understanding of EMMER, let's learn more about **arguments used for feature selection** in our next section.
  
