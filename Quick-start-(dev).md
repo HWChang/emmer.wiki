@@ -58,24 +58,31 @@ After decide whether you want to transform and filter input data, you need to se
 - Arguments used for feature selection **(TODO: add this page)**
 - Parameter optimization **(TODO: add this page)**
 
-You will notice ```-p``` and ```-s``` in our example. ```-p``` tells EMMER to plot PCA plot(s). When using ```-p``` argument, EMMER will generate an interactive window that allows you to rotate 3D PCA plot(s). Once you are satisfy with the result, simply close the window and you will see a PDF file appear under ```where_you_want_to_store_the_script```
+You will notice ```-p``` and ```-s``` in our example. ```-p``` tells EMMER to plot PCA plot(s). When using ```-p``` argument, EMMER will generate an interactive window that allows you to rotate 3D PCA plot(s). Once you are satisfy with the result, simply close the window and you will see a PDF file appear under ```where_you_want_to_store_the_script```. 
+
+**Current limitation:** EMMER cannot generate PCA plot if you only input one csv file (```-i```). 
 
 - How can I change the coloring or aesthetic settings **(TODO: add this page)** 
 
 We designed ```emmer.harvest``` module for feature selection and quick sanity checks. Add ```-s``` and ```-p``` together in the command will tell EMMER to generate plots for sanity checks. For example, how do you know the filter setting make sense? You can see if you set a reasonable filter by comparing **Fig. 3A** and **Fig. 3C**. To see if your thresholds for feature selection is OK, you can compare **Fig. 3A** to **Fig. 3E**. If **Fig. 3A** and **Fig. 3E** looks similar, the thresholds you use is fine.
 
-In addition to our PCA plot, EMMER will generate two folders under ```where_you_want_to_store_the_script```. You can find a log in ```emmer_notebook```. You will see a lot of files in ```output``` folder. Inside the ```output``` folder, you should see a csv file called ```information_rich_features_summary.csv```. 
+**Known bug:** EMMER will generate error when the feature selection results in only one or two information-rich features and you still want to use ```-s``` for sanity checks.
+
+In addition to our PCA plot, EMMER will generate two folders under ```where_you_want_to_store_the_script```. You can find a log in ```emmer_notebook```. You will see a lot of files in ```output``` folder. Inside the ```output``` folder, you should see a csv file called ```information_rich_features_summary.csv```. The matrix in ```information_rich_features_summary.csv``` looks like this:
 
 ```
 	group_A.csv	group_B.csv
-ASV_1	1	0
-ASV_15	0	1
-ASV_2	1	1
-ASV_3	1	0
-ASV_32	0	1
-ASV_4	0	1
-ASV_7	0	1
+ASV_1	1	        0
+ASV_15	0           	1
+ASV_2	1	        1
+ASV_3	1	        0
+ASV_32	0	        1
+ASV_4	0	        1
+ASV_7	0	        1
 ```
+In this matrix, row names are the name of information-rich feature. Each column corresponding to a input csv file (based on ```-i``` setting). "1" and "0" means whether a given feature is a information-rich feature in a given input csv file. For example you can see (1,1) in this matrix is "1", that means "ASV_1" is considered as an information-rich feature in "group_A.csv". You can also see (1,2) is a "0", that means "ASV_1" is not considered as an information-rich feature in "group_B.csv".
+
+- How reliable is this information-rich feature calling method? **(TODO: add this page)** 
 
 With the basic understanding of EMMER, let's learn more about **arguments used for feature selection** in our next section.
  
