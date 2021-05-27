@@ -39,5 +39,7 @@ Now, let turn our attention to understanding the arguments in our example comman
 python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0.001 -z 0.33 -r -p -q -s
 ```
 As illustrate in **Fig. 2**, we can transform and/or filter the input matrix before running EMMER. The objective of data filtering is to speed up EMMER feature selection step. You might need some prior knowledge when deciding whether your want to transform or filter the data. 
+
+
 In our command, ```-r``` tells EMMER that you want to filter the data. When adding this argument, EMMER will row normalized your input data before the filter and feature selection steps. In microbiota dataset, using ```-r``` allow user to convert a "count" matrix into a "relative abundance" matrix.
 
