@@ -11,6 +11,12 @@ EMMER, which stands for Entropy-based Method for Microbial Ecology Research, is 
 - **[2. Arguments used for feature selection](https://github.com/HWChang/emmer/wiki/2.-Arguments-used-for-feature-selection)**
 - **[3. Parameter optimization](https://github.com/HWChang/emmer/wiki/3.-Parameter-optimization)**
 
+Or
+```
+python3 -m emmer.harvest -g
+python3 -m emmer.bake -g
+```
+To get more information about different arguments.
 
 ## About
 - **Version:** 1.0
