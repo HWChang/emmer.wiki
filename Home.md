@@ -9,7 +9,7 @@ EMMER, which stands for Entropy-based Method for Microbial Ecology Research, is 
 - **[0. Download and Dependency](https://github.com/HWChang/emmer/wiki/Download-and-Dependency)**
 - **[1. Quick start](https://github.com/HWChang/emmer/wiki/1.-Quick-start)**
 - **[2. Arguments used for feature selection](https://github.com/HWChang/emmer/wiki/2.-Arguments-used-for-feature-selection)**
-- [Tutorial](https://github.com/HWChang/emmer/wiki/Tutorial)
+
 
 
 ## About
