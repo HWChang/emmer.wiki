@@ -47,7 +47,7 @@ python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0
 
 - Tell me more about one versus multiple csv files **(TODO: add this page)**
 
-As illustrate in **Fig. 2**, we can transform and/or filter the input matrix before running EMMER. The objective of data filtering is to speed up EMMER feature selection step. You might need some prior knowledge when deciding whether your want to transform or filter the data. 
+As illustrate in **Fig. 2**, we can transform and/or filter the input matrix before running EMMER feature selection step. The objective of data filtering is to speed up EMMER feature selection step. You might need some prior knowledge when deciding whether your want to transform or filter the data. 
 
 In our command, ```-r``` tells EMMER that you want to transform the input matrix. When adding this argument, EMMER will row normalized your input data before the filter and feature selection steps. In microbiota dataset, using ```-r``` allow user to convert a "count" matrix into a "relative abundance" matrix.
 
