@@ -6,16 +6,18 @@ EMMER, which stands for Entropy-based Method for Microbial Ecology Research, is 
 
 
 ## How to use EMMER
-- **[0. Download and Dependency](https://github.com/HWChang/emmer/wiki/Download-and-Dependency)**
-- **[1. Quick start](https://github.com/HWChang/emmer/wiki/1.-Quick-start)**
-- **[2. Arguments used for feature selection](https://github.com/HWChang/emmer/wiki/2.-Arguments-used-for-feature-selection)**
-- **[3. Parameter optimization](https://github.com/HWChang/emmer/wiki/3.-Parameter-optimization)**
-
 To get more information about different arguments, you can also use the following commands:
 ```
 python3 -m emmer.harvest -g
 python3 -m emmer.bake -g
 ```
+**Download, dependency and versions**
+- **[0. Download and Dependency](https://github.com/HWChang/emmer/wiki/Download-and-Dependency)**
+
+**Quick start**
+- **[1-0. Feature selection](https://github.com/HWChang/emmer/wiki/1.-Quick-start)**
+- **[1-1. Arguments used for feature selection](https://github.com/HWChang/emmer/wiki/2.-Arguments-used-for-feature-selection)**
+- **[1-2. Parameter optimization](https://github.com/HWChang/emmer/wiki/3.-Parameter-optimization)**
 
 
 ## About
