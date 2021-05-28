@@ -43,7 +43,7 @@ Now, let turn our attention to understanding the arguments in our example comman
 python3 -m emmer.harvest -i emmer/data/data_dir_3 -f 'HardFilter' -u 2 -l 2 -d 0.001 -z 0.33 -r -p -q -s
 ```
 
-```-i``` is the input directory that contains one or many csv files or a path to specific csv file.
+```-i``` is the input directory that contains one or many csv files or a path to a specific csv file.
 
 - Tell me more about one versus multiple csv files **(TODO: add this page)**
 
