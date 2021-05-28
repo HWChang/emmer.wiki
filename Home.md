@@ -17,7 +17,7 @@ Following is the complete manual for EMMER:
 - **[0. Download and Dependency](https://github.com/HWChang/emmer/wiki/Download-and-Dependency)**
 
 **Quick start**
-- **[1. Feature selection](https://github.com/HWChang/emmer/wiki/1.-Quick-start)**
+- **[1. Feature selection](https://github.com/HWChang/emmer/wiki/1.-Feature-selection)**
 - **[2. Arguments used for feature selection](https://github.com/HWChang/emmer/wiki/2.-Arguments-used-for-feature-selection)**
 - **[3. Parameter optimization](https://github.com/HWChang/emmer/wiki/3.-Parameter-optimization)**
 
