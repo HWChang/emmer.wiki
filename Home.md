@@ -21,6 +21,8 @@ Following is the complete manual for EMMER:
 - **[2. Arguments used for feature selection](https://github.com/HWChang/emmer/wiki/2.-Arguments-used-for-feature-selection)**
 - **[3. Parameter optimization](https://github.com/HWChang/emmer/wiki/3.-Parameter-optimization)**
 
+**Before working on your own data**
+- **4. PCA on covariance or correlation matrix?**
 
 ## About
 - **Version:** 1.0
