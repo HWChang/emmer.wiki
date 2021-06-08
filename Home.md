@@ -8,8 +8,15 @@ EMMER, which stands for Entropy-based Method for Microbial Ecology Research, is 
 ## How to use EMMER
 To get more information about different arguments, you can also use the following commands:
 ```
-python3 -m emmer.harvest -g
-python3 -m emmer.bake -g
+# after download from pypi or conda
+cd where_your_what_to_put_the_output_files
+python3 -m piemmer.harvest -g
+python3 -m piemmer.bake -g
+
+# after download from github
+cd where_you_what_to_store_your_file/emmer
+python3 -m piemmer.harvest -g
+python3 -m piemmer.bake -g
 ```
 Following is a complete manual for EMMER:
 
