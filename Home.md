@@ -14,7 +14,7 @@ python3 -m emmer.bake -g
 Following is a complete manual for EMMER:
 
 **Download, dependency and versions**
-- **[0. Download and Dependency](https://github.com/HWChang/emmer/wiki/0.-Download-and-Dependency)**
+- **[0. Download, Dependency and version difference](https://github.com/HWChang/emmer/wiki/0.-Download,-Dependency-and-version-difference)**
 
 **Quick start**
 - **[1. Feature selection](https://github.com/HWChang/emmer/wiki/1.-Feature-selection)**
